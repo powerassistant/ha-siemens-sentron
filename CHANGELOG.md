@@ -2,7 +2,27 @@
 
 All notable changes to this project are documented here.
 
-## [V26.10.12] - Unreleased
+## [V26.11.1]
+
+### Added
+
+- Swedish translations for setup, entities, and device states. Swedish
+  Powercenter and PAC2200 readings sort by measurement family, with phase
+  labels at the end. VersiCharge uses charger-specific names.
+
+### Fixed
+
+- Home Assistant now recognizes frequency, reactive power, and power factor
+  on the 5SL6 COM MCB, 5SL6 COM MCB RCM, 5SV6 COM AFDD, and 5TY1 COM ECPD.
+- Power factor now supports long-term measurement statistics on the two 5SL6
+  profiles and the 5SV6 COM AFDD. The 5TY1 COM ECPD already supported these
+  statistics. Existing installations keep their entity IDs.
+
+Thanks to [@Cm0n89](https://github.com/Cm0n89) for the Swedish translation,
+the sensor metadata fixes, and the follow-up on naming in
+[PR #3](https://github.com/powerassistant/ha-siemens-sentron/pull/3).
+
+## [V26.10.12] - 2026-10-12
 
 ### Changed
 
