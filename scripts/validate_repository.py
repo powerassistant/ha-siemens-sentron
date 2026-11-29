@@ -74,6 +74,7 @@ def validate(*, allow_release_gates: bool) -> list[str]:
         INTEGRATION / "versicharge.py",
         INTEGRATION / "translations" / "en.json",
         INTEGRATION / "translations" / "de.json",
+        INTEGRATION / "translations" / "sv.json",
         INTEGRATION / "brand" / "icon.png",
     ]
     for path in required_root + required_integration:
@@ -140,6 +141,13 @@ def validate(*, allow_release_gates: bool) -> list[str]:
         extra_de = sorted(leaf_paths(german) - leaf_paths(english))
         errors.append(
             f"translations/de.json: schema mismatch; missing={missing_de}, extra={extra_de}"
+        )
+    swedish = load_json(INTEGRATION / "translations" / "sv.json", errors)
+    if leaf_paths(english) != leaf_paths(swedish):
+        missing_sv = sorted(leaf_paths(english) - leaf_paths(swedish))
+        extra_sv = sorted(leaf_paths(swedish) - leaf_paths(english))
+        errors.append(
+            f"translations/sv.json: schema mismatch; missing={missing_sv}, extra={extra_sv}"
         )
 
     translated_entities = english.get("entity", {})

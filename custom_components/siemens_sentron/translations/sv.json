@@ -1,0 +1,854 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Anslut en Siemens SENTRON-enhet",
+        "description": "Ange IP-adress eller värdnamn och Modbus TCP-inställningar för en Siemens SENTRON Powercenter, PAC2200 eller VersiCharge. Integrationen identifierar den anslutna huvudenheten. För Powercenter upptäcks även anslutna enheter som stöds.",
+        "data": {
+          "host": "IP-adress eller värdnamn",
+          "modbus_unit_id": "Modbus-enhets-ID",
+          "port": "Modbus TCP-port"
+        },
+        "data_description": {
+          "modbus_unit_id": "Används endast för VersiCharge. Standard: 2, reserv: 1."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Kunde inte ansluta till enheten. Kontrollera adress, Modbus TCP-inställningar och nätverksåtkomst.",
+      "unsupported_device": "Den anslutna Modbus-enheten är inte en Siemens SENTRON Powercenter, PAC2200 eller VersiCharge som stöds."
+    },
+    "abort": {
+      "already_configured": "Denna IP-adress eller värdnamn och port är redan konfigurerade."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "active_power": {
+        "name": "Effekt – aktiv"
+      },
+      "actual_tariff": {
+        "name": "Aktuell tariff"
+      },
+      "alarm_manual_off_active": {
+        "name": "Larm manuellt frånslag aktivt"
+      },
+      "alarm_rcm_active": {
+        "name": "RCM-larm aktivt"
+      },
+      "alarm_state": {
+        "name": "Larmstatus"
+      },
+      "alarm_trip_active": {
+        "name": "Utlösning aktiv"
+      },
+      "apparent_power": {
+        "name": "Effekt – skenbar"
+      },
+      "attached_device_type": {
+        "name": "Ansluten enhetstyp"
+      },
+      "average_temperature": {
+        "name": "Temperatur – medelvärde"
+      },
+      "ble_signal_strength_rssi": {
+        "name": "BLE-signalstyrka"
+      },
+      "breaker_state": {
+        "name": "Brytarläge"
+      },
+      "connection_state": {
+        "name": "Anslutningsstatus"
+      },
+      "counter_configurable": {
+        "name": "Konfigurerbar räknare"
+      },
+      "current": {
+        "name": "Ström"
+      },
+      "current_average": {
+        "name": "Ström"
+      },
+      "current_l1": {
+        "name": "Ström L1"
+      },
+      "current_l2": {
+        "name": "Ström L2"
+      },
+      "current_l3": {
+        "name": "Ström L3"
+      },
+      "current_neutral": {
+        "name": "Ström N"
+      },
+      "date_time": {
+        "name": "Enhetstid"
+      },
+      "device_diagnostics_status": {
+        "name": "Enhetsdiagnostik och status"
+      },
+      "device_test_status": {
+        "name": "Status enhetstest"
+      },
+      "device_test_timestamp": {
+        "name": "Tidpunkt Self-RCD-test"
+      },
+      "dido_input_1": {
+        "name": "Digital ingång 1"
+      },
+      "dido_input_2": {
+        "name": "Digital ingång 2"
+      },
+      "discovered_devices": {
+        "name": "Upptäckta enheter"
+      },
+      "energy_active_export_tariff_1_collective": {
+        "name": "Energi – aktiv export tariff 1"
+      },
+      "energy_active_export_tariff_1_l1": {
+        "name": "Energi – aktiv export tariff 1 L1"
+      },
+      "energy_active_export_tariff_1_l2": {
+        "name": "Energi – aktiv export tariff 1 L2"
+      },
+      "energy_active_export_tariff_1_l3": {
+        "name": "Energi – aktiv export tariff 1 L3"
+      },
+      "energy_active_export_tariff_2_collective": {
+        "name": "Energi – aktiv export tariff 2"
+      },
+      "energy_active_export_tariff_2_l1": {
+        "name": "Energi – aktiv export tariff 2 L1"
+      },
+      "energy_active_export_tariff_2_l2": {
+        "name": "Energi – aktiv export tariff 2 L2"
+      },
+      "energy_active_export_tariff_2_l3": {
+        "name": "Energi – aktiv export tariff 2 L3"
+      },
+      "energy_active_import_tariff_1_collective": {
+        "name": "Energi – aktiv import tariff 1"
+      },
+      "energy_active_import_tariff_1_l1": {
+        "name": "Energi – aktiv import tariff 1 L1"
+      },
+      "energy_active_import_tariff_1_l2": {
+        "name": "Energi – aktiv import tariff 1 L2"
+      },
+      "energy_active_import_tariff_1_l3": {
+        "name": "Energi – aktiv import tariff 1 L3"
+      },
+      "energy_active_import_tariff_2_collective": {
+        "name": "Energi – aktiv import tariff 2"
+      },
+      "energy_active_import_tariff_2_l1": {
+        "name": "Energi – aktiv import tariff 2 L1"
+      },
+      "energy_active_import_tariff_2_l2": {
+        "name": "Energi – aktiv import tariff 2 L2"
+      },
+      "energy_active_import_tariff_2_l3": {
+        "name": "Energi – aktiv import tariff 2 L3"
+      },
+      "energy_apparent_tariff_1_collective": {
+        "name": "Energi – skenbar tariff 1"
+      },
+      "energy_apparent_tariff_1_l1": {
+        "name": "Energi – skenbar tariff 1 L1"
+      },
+      "energy_apparent_tariff_1_l2": {
+        "name": "Energi – skenbar tariff 1 L2"
+      },
+      "energy_apparent_tariff_1_l3": {
+        "name": "Energi – skenbar tariff 1 L3"
+      },
+      "energy_apparent_tariff_2_collective": {
+        "name": "Energi – skenbar tariff 2"
+      },
+      "energy_apparent_tariff_2_l1": {
+        "name": "Energi – skenbar tariff 2 L1"
+      },
+      "energy_apparent_tariff_2_l2": {
+        "name": "Energi – skenbar tariff 2 L2"
+      },
+      "energy_apparent_tariff_2_l3": {
+        "name": "Energi – skenbar tariff 2 L3"
+      },
+      "energy_export": {
+        "name": "Energi – aktiv export"
+      },
+      "energy_import": {
+        "name": "Energi – aktiv import"
+      },
+      "energy_reactive_export_tariff_1_collective": {
+        "name": "Energi – reaktiv export tariff 1"
+      },
+      "energy_reactive_export_tariff_1_l1": {
+        "name": "Energi – reaktiv export tariff 1 L1"
+      },
+      "energy_reactive_export_tariff_1_l2": {
+        "name": "Energi – reaktiv export tariff 1 L2"
+      },
+      "energy_reactive_export_tariff_1_l3": {
+        "name": "Energi – reaktiv export tariff 1 L3"
+      },
+      "energy_reactive_export_tariff_2_collective": {
+        "name": "Energi – reaktiv export tariff 2"
+      },
+      "energy_reactive_export_tariff_2_l1": {
+        "name": "Energi – reaktiv export tariff 2 L1"
+      },
+      "energy_reactive_export_tariff_2_l2": {
+        "name": "Energi – reaktiv export tariff 2 L2"
+      },
+      "energy_reactive_export_tariff_2_l3": {
+        "name": "Energi – reaktiv export tariff 2 L3"
+      },
+      "energy_reactive_import_tariff_1_collective": {
+        "name": "Energi – reaktiv import tariff 1"
+      },
+      "energy_reactive_import_tariff_1_l1": {
+        "name": "Energi – reaktiv import tariff 1 L1"
+      },
+      "energy_reactive_import_tariff_1_l2": {
+        "name": "Energi – reaktiv import tariff 1 L2"
+      },
+      "energy_reactive_import_tariff_1_l3": {
+        "name": "Energi – reaktiv import tariff 1 L3"
+      },
+      "energy_reactive_import_tariff_2_collective": {
+        "name": "Energi – reaktiv import tariff 2"
+      },
+      "energy_reactive_import_tariff_2_l1": {
+        "name": "Energi – reaktiv import tariff 2 L1"
+      },
+      "energy_reactive_import_tariff_2_l2": {
+        "name": "Energi – reaktiv import tariff 2 L2"
+      },
+      "energy_reactive_import_tariff_2_l3": {
+        "name": "Energi – reaktiv import tariff 2 L3"
+      },
+      "firmware": {
+        "name": "Firmwareversion"
+      },
+      "frequency": {
+        "name": "Frekvens"
+      },
+      "last_state_rcd_test": {
+        "name": "Senaste RCD-testresultat"
+      },
+      "leakage": {
+        "name": "RCM RMS lågpass kanal 1"
+      },
+      "manufacturer_id": {
+        "name": "Tillverkar-ID"
+      },
+      "online_status": {
+        "name": "Onlinestatus"
+      },
+      "operating_hours_overall": {
+        "name": "Drifttimmar"
+      },
+      "order_id": {
+        "name": "Artikelnummer"
+      },
+      "output_1_forcing": {
+        "name": "Tvångsstyrningskälla utgång 1"
+      },
+      "output_2_forcing": {
+        "name": "Tvångsstyrningskälla utgång 2"
+      },
+      "power_active_collective": {
+        "name": "Effekt – aktiv"
+      },
+      "power_active_l1": {
+        "name": "Effekt – aktiv L1"
+      },
+      "power_active_l2": {
+        "name": "Effekt – aktiv L2"
+      },
+      "power_active_l3": {
+        "name": "Effekt – aktiv L3"
+      },
+      "power_active_max_actual_period": {
+        "name": "Effekt – aktiv max aktuell period"
+      },
+      "power_active_min_actual_period": {
+        "name": "Effekt – aktiv min aktuell period"
+      },
+      "power_apparent_collective": {
+        "name": "Effekt – skenbar"
+      },
+      "power_apparent_l1": {
+        "name": "Effekt – skenbar L1"
+      },
+      "power_apparent_l2": {
+        "name": "Effekt – skenbar L2"
+      },
+      "power_apparent_l3": {
+        "name": "Effekt – skenbar L3"
+      },
+      "power_factor": {
+        "name": "Effekt – effektfaktor"
+      },
+      "power_factor_collective": {
+        "name": "Effekt – effektfaktor"
+      },
+      "power_factor_l1": {
+        "name": "Effekt – effektfaktor L1"
+      },
+      "power_factor_l2": {
+        "name": "Effekt – effektfaktor L2"
+      },
+      "power_factor_l3": {
+        "name": "Effekt – effektfaktor L3"
+      },
+      "power_reactive_q1_collective": {
+        "name": "Effekt – reaktiv Q1"
+      },
+      "power_reactive_q1_l1": {
+        "name": "Effekt – reaktiv Q1 L1"
+      },
+      "power_reactive_q1_l2": {
+        "name": "Effekt – reaktiv Q1 L2"
+      },
+      "power_reactive_q1_l3": {
+        "name": "Effekt – reaktiv Q1 L3"
+      },
+      "power_reactive_q1_max_actual_period": {
+        "name": "Effekt – reaktiv Q1 max aktuell period"
+      },
+      "power_reactive_q1_min_actual_period": {
+        "name": "Effekt – reaktiv Q1 min aktuell period"
+      },
+      "powercenter_write_cooldown": {
+        "name": "Spärrtid efter skrivning"
+      },
+      "radio_channel": {
+        "name": "Radiokanal"
+      },
+      "radio_signal_strength_rssi": {
+        "name": "Radiosignalstyrka"
+      },
+      "rca_handle_state": {
+        "name": "Handtagsläge"
+      },
+      "rcm_ac_basic_frequency": {
+        "name": "RCM AC grundton"
+      },
+      "rcm_ac_low_pass": {
+        "name": "RCM AC lågpass"
+      },
+      "rcm_rms_low_pass": {
+        "name": "RCM RMS lågpass"
+      },
+      "rcm_test_status": {
+        "name": "Status RCM-test"
+      },
+      "rcm_test_timestamp": {
+        "name": "Tidpunkt RCM-test"
+      },
+      "reactive_power": {
+        "name": "Effekt – reaktiv"
+      },
+      "unit_id": {
+        "name": "Modbus-enhets-ID"
+      },
+      "standby_cooldown": {
+        "name": "Spärrtid standby"
+      },
+      "state_binary_inputs": {
+        "name": "Digital ingång 1"
+      },
+      "state_binary_outputs": {
+        "name": "Digital utgång 1"
+      },
+      "temperature": {
+        "name": "Temperatur"
+      },
+      "test_status_rcm": {
+        "name": "Status RCM-test"
+      },
+      "test_status_self_rcd": {
+        "name": "Status Self-RCD-test"
+      },
+      "unlock_acknowledge": {
+        "name": "Återstående tid för upplåsningsbekräftelse"
+      },
+      "unlock_status": {
+        "name": "Upplåsningsstatus"
+      },
+      "variant": {
+        "name": "Enhetsvariant"
+      },
+      "voltage": {
+        "name": "Spänning"
+      },
+      "voltage_average_ph_n": {
+        "name": "Spänning L-N"
+      },
+      "voltage_average_ph_ph": {
+        "name": "Spänning L-L"
+      },
+      "voltage_ph_n_l1": {
+        "name": "Spänning L1-N"
+      },
+      "voltage_ph_n_l2": {
+        "name": "Spänning L2-N"
+      },
+      "voltage_ph_n_l3": {
+        "name": "Spänning L3-N"
+      },
+      "voltage_ph_ph_l1_l2": {
+        "name": "Spänning L1-L2"
+      },
+      "voltage_ph_ph_l2_l3": {
+        "name": "Spänning L2-L3"
+      },
+      "voltage_ph_ph_l3_l1": {
+        "name": "Spänning L3-L1"
+      },
+      "versicharge_energy_total": {
+        "name": "Total laddad energi"
+      },
+      "versicharge_active_power_total": {
+        "name": "Laddeffekt"
+      },
+      "versicharge_evse_state": {
+        "name": "EVSE-status",
+        "state": {
+          "not_connected": "Inget fordon anslutet",
+          "connected": "Fordon anslutet",
+          "charging": "Laddar",
+          "recoverable_fault": "Återställbart fel",
+          "non_recoverable_fault": "Ej återställbart fel",
+          "unknown": "Okänd"
+        }
+      },
+      "versicharge_ocpp_state": {
+        "name": "OCPP-status",
+        "state": {
+          "available": "Tillgänglig",
+          "preparing": "Förbereder",
+          "charging": "Laddar",
+          "suspended_ev": "Pausad av fordonet",
+          "suspended_evse": "Pausad av laddstationen",
+          "faulted": "Fel",
+          "finishing": "Avslutar",
+          "unavailable": "Otillgänglig",
+          "unknown": "Okänd"
+        }
+      },
+      "versicharge_error": {
+        "name": "Felstatus",
+        "state": {
+          "adc_fault": "ADC-fel",
+          "any_line_phase_over_voltage": "Överspänning på någon av nätsidans faser",
+          "any_line_phase_under_voltage": "Underspänning på någon av nätsidans faser",
+          "any_line_phase_zero_voltage": "Nollspänning på någon av nätsidans faser",
+          "any_load_phase_over_voltage": "Överspänning på någon av lastsidans faser",
+          "any_load_phase_under_voltage": "Underspänning på någon av lastsidans faser",
+          "any_load_phase_zero_voltage": "Nollspänning på någon av lastsidans faser",
+          "bad_amp_switch_position": "Ogiltigt läge på strömväljaren",
+          "bad_pilot_voltage": "Ogiltig pilotspänning",
+          "cable_max_temperature_fault": "Övertemperatur i kabel",
+          "cable_temperature_ptca_fault": "Fel på kabeltemperaturgivare PTCA",
+          "cable_temperature_ptca_ptcb_fault": "Fel på kabeltemperaturgivare PTCA och PTCB",
+          "cable_temperature_ptcb_fault": "Fel på kabeltemperaturgivare PTCB",
+          "ccid_close_on_fault": "CCID inkoppling vid fel",
+          "ccid_fault": "CCID-fel",
+          "ccid_self_test_fault": "CCID-självtestfel",
+          "connector_lock_fault": "Fel på kontaktlås",
+          "contactor_open": "Kontaktor öppen",
+          "diode_fault": "Diodfel",
+          "eeprom_read_write_fault": "EEPROM läs-/skrivfel",
+          "fram_read_write_fault": "FRAM läs-/skrivfel",
+          "ground_monitoring_fault": "Fel i jordövervakning",
+          "j1772_communication_fault": "J1772-kommunikationsfel",
+          "line_phase_a_over_voltage": "Överspänning nätsida fas A",
+          "line_phase_a_under_voltage": "Underspänning nätsida fas A",
+          "line_phase_a_zero_voltage": "Nollspänning nätsida fas A",
+          "line_phase_b_over_voltage": "Överspänning nätsida fas B",
+          "line_phase_b_under_voltage": "Underspänning nätsida fas B",
+          "line_phase_b_zero_voltage": "Nollspänning nätsida fas B",
+          "line_phase_c_over_voltage": "Överspänning nätsida fas C",
+          "line_phase_c_under_voltage": "Underspänning nätsida fas C",
+          "line_phase_c_zero_voltage": "Nollspänning nätsida fas C",
+          "load_phase_a_over_voltage": "Överspänning lastsida fas A",
+          "load_phase_a_under_voltage": "Underspänning lastsida fas A",
+          "load_phase_a_zero_voltage": "Nollspänning lastsida fas A",
+          "load_phase_b_over_voltage": "Överspänning lastsida fas B",
+          "load_phase_b_under_voltage": "Underspänning lastsida fas B",
+          "load_phase_b_zero_voltage": "Nollspänning lastsida fas B",
+          "load_phase_c_over_voltage": "Överspänning lastsida fas C",
+          "load_phase_c_under_voltage": "Underspänning lastsida fas C",
+          "load_phase_c_zero_voltage": "Nollspänning lastsida fas C",
+          "metering_chip_read_write_fault": "Läs-/skrivfel i mätkrets",
+          "no_fault": "Inget fel",
+          "onboard_temperature_fault": "Fel intern temperatur",
+          "onboard_temperature_ntca_fault": "Fel på intern temperaturgivare NTCA",
+          "onboard_temperature_ntca_ntcb_fault": "Fel på interna temperaturgivare NTCA och NTCB",
+          "onboard_temperature_ntcb_fault": "Fel på intern temperaturgivare NTCB",
+          "over_current_fault": "Överströmsfel",
+          "over_temperature": "Övertemperatur",
+          "reserved": "Reserverad",
+          "sgd_communication_fault": "SGD-kommunikationsfel",
+          "static_memory_fault": "Fel i statiskt minne",
+          "welded_contact_phase_a_fault": "Fastsvetsad kontakt fas A",
+          "welded_contact_phase_b_fault": "Fastsvetsad kontakt fas B",
+          "welded_contact_phase_c_fault": "Fastsvetsad kontakt fas C",
+          "unknown": "Okänd"
+        }
+      },
+      "versicharge_charging_current_limit": {
+        "name": "Laddströmsgräns"
+      },
+      "versicharge_minimum_charging_power": {
+        "name": "Minsta laddeffekt"
+      },
+      "versicharge_maximum_charging_power": {
+        "name": "Högsta laddeffekt"
+      },
+      "versicharge_charger_phase": {
+        "name": "Laddarens fasläge",
+        "state": {
+          "single_phase": "Enfas",
+          "three_phase": "Trefas",
+          "unknown": "Okänd"
+        }
+      },
+      "versicharge_effective_phase_count": {
+        "name": "Antal faser för styrning"
+      },
+      "versicharge_current_l1": {
+        "name": "Laddström L1"
+      },
+      "versicharge_current_l2": {
+        "name": "Laddström L2"
+      },
+      "versicharge_current_l3": {
+        "name": "Laddström L3"
+      },
+      "versicharge_current_phase_sum": {
+        "name": "Laddström fassumma"
+      },
+      "versicharge_voltage_l1_n": {
+        "name": "Spänning L1-N"
+      },
+      "versicharge_voltage_l2_n": {
+        "name": "Spänning L2-N"
+      },
+      "versicharge_voltage_l3_n": {
+        "name": "Spänning L3-N"
+      },
+      "versicharge_voltage_l1_l2": {
+        "name": "Spänning L1-L2"
+      },
+      "versicharge_voltage_l2_l3": {
+        "name": "Spänning L2-L3"
+      },
+      "versicharge_voltage_l3_l1": {
+        "name": "Spänning L3-L1"
+      },
+      "versicharge_active_power_l1": {
+        "name": "Aktiv effekt L1"
+      },
+      "versicharge_active_power_l2": {
+        "name": "Aktiv effekt L2"
+      },
+      "versicharge_active_power_l3": {
+        "name": "Aktiv effekt L3"
+      },
+      "versicharge_active_power_total_reported": {
+        "name": "Total aktiv effekt rapporterad av laddaren"
+      },
+      "versicharge_apparent_power_l1": {
+        "name": "Skenbar effekt L1"
+      },
+      "versicharge_apparent_power_l2": {
+        "name": "Skenbar effekt L2"
+      },
+      "versicharge_apparent_power_l3": {
+        "name": "Skenbar effekt L3"
+      },
+      "versicharge_apparent_power_total": {
+        "name": "Total skenbar effekt"
+      },
+      "versicharge_reactive_power_l1": {
+        "name": "Reaktiv effekt L1"
+      },
+      "versicharge_reactive_power_l2": {
+        "name": "Reaktiv effekt L2"
+      },
+      "versicharge_reactive_power_l3": {
+        "name": "Reaktiv effekt L3"
+      },
+      "versicharge_reactive_power_total": {
+        "name": "Total reaktiv effekt"
+      },
+      "versicharge_power_factor_l1": {
+        "name": "Effektfaktor L1"
+      },
+      "versicharge_power_factor_l2": {
+        "name": "Effektfaktor L2"
+      },
+      "versicharge_power_factor_l3": {
+        "name": "Effektfaktor L3"
+      },
+      "versicharge_power_factor_average": {
+        "name": "Medeleffektfaktor"
+      },
+      "versicharge_temperature_onboard_a": {
+        "name": "Intern temperatur A"
+      },
+      "versicharge_temperature_onboard_b": {
+        "name": "Intern temperatur B"
+      },
+      "versicharge_temperature_offboard_a": {
+        "name": "Kabeltemperatur A"
+      },
+      "versicharge_temperature_offboard_b": {
+        "name": "Kabeltemperatur B"
+      },
+      "versicharge_fallback_current": {
+        "name": "Reservström"
+      },
+      "versicharge_fallback_time": {
+        "name": "Reservtid"
+      },
+      "versicharge_session_energy_target_raw": {
+        "name": "Energimål för session (rå)"
+      },
+      "versicharge_production_date": {
+        "name": "Tillverkningsdatum"
+      },
+      "versicharge_platform_type": {
+        "name": "Plattformstyp",
+        "state": {
+          "residential": "Bostad",
+          "commercial": "Kommersiell",
+          "erk": "ERK",
+          "unknown": "Okänd"
+        }
+      },
+      "versicharge_number_of_outlets": {
+        "name": "Antal uttag"
+      },
+      "versicharge_outlet_type": {
+        "name": "Uttagstyp",
+        "state": {
+          "left_type_2_socket": "Vänster Typ 2-uttag",
+          "left_type_2_cable_7m": "Vänster Typ 2-kabel (7 m)",
+          "left_type_2_shuttered_france": "Vänster Typ 2-uttag med skydd (Frankrike)",
+          "left_type_1_cable_7m": "Vänster Typ 1-kabel (7 m)",
+          "left_gbt_cable_6m": "Vänster GB/T-kabel (6 m)",
+          "front_j1772_20ft": "Främre J1772-kabel (20 ft)",
+          "front_j1772_25ft": "Främre J1772-kabel (25 ft)",
+          "right_type_2_socket": "Höger Typ 2-uttag",
+          "right_type_2_cable_7m": "Höger Typ 2-kabel (7 m)",
+          "right_shuttered_e_plug": "Höger uttag typ E med skydd",
+          "right_type_1_cable_7m": "Höger Typ 1-kabel (7 m)",
+          "right_shuttered_f_plug": "Höger uttag typ F med skydd",
+          "right_shuttered_cover": "Höger skyddslucka",
+          "reserved_13": "Reserverad (13)",
+          "dual_type_2_sockets": "Dubbla Typ 2-uttag",
+          "dual_type_2_cables_7m": "Dubbla Typ 2-kablar (7 m)",
+          "dual_type_2_france_7m": "Dubbla Typ 2-uttag med skydd (Frankrike)",
+          "dual_type_1_cables_7m": "Dubbla Typ 1-kablar (7 m)",
+          "dual_gbt_cables_7m": "Dubbla GB/T-kablar (7 m)",
+          "ccs1_j1772_25ft": "CCS1/J1772-kabel (25 ft)",
+          "reserved_20": "Reserverad (20)",
+          "reserved_21": "Reserverad (21)",
+          "blocked": "Blockerad",
+          "unknown": "Okänd"
+        }
+      },
+      "versicharge_delay_setting": {
+        "name": "Fördröjningsinställning",
+        "state": {
+          "off": "Av",
+          "2_hours": "2 timmar",
+          "4_hours": "4 timmar",
+          "6_hours": "6 timmar",
+          "8_hours": "8 timmar",
+          "unknown": "Okänd"
+        }
+      },
+      "versicharge_connectivity": {
+        "name": "Uppkoppling",
+        "state": {
+          "not_commissioned": "Ej driftsatt",
+          "wifi": "Wi-Fi",
+          "cellular": "Mobilnät",
+          "ethernet": "Ethernet",
+          "unknown": "Okänd"
+        }
+      },
+      "versicharge_rated_current": {
+        "name": "Märkström"
+      },
+      "versicharge_installation_current": {
+        "name": "Installationens strömgräns"
+      },
+      "versicharge_meter_type": {
+        "name": "Mätartyp",
+        "state": {
+          "none": "Ingen",
+          "basic": "Bas",
+          "ansi": "ANSI",
+          "mid": "MID",
+          "integrated_mid": "Integrerad MID",
+          "erk": "ERK",
+          "cmc": "CMC",
+          "onboard_cmc": "Inbyggd CMC",
+          "blocked": "Blockerad",
+          "unknown": "Okänd"
+        }
+      },
+      "versicharge_a8_firmware": {
+        "name": "A8-firmware"
+      },
+      "versicharge_m0_firmware": {
+        "name": "M0-firmware"
+      },
+      "versicharge_modbus_app_version": {
+        "name": "Modbus-appversion"
+      },
+      "versicharge_firmware_variant": {
+        "name": "Firmwarevariant"
+      },
+      "versicharge_firmware_release_date": {
+        "name": "Firmwarens releasedatum"
+      },
+      "versicharge_register_profile": {
+        "name": "Registerprofil",
+        "state": {
+          "legacy": "Äldre",
+          "modern": "Modern",
+          "modern_assumed": "Modern (antagen)"
+        }
+      },
+      "versicharge_register_map": {
+        "name": "Registerkarta"
+      },
+      "versicharge_modbus_unit_id": {
+        "name": "Modbus-enhets-ID"
+      }
+    },
+    "switch": {
+      "locate_device": {
+        "name": "Identifiera"
+      },
+      "output_force_1": {
+        "name": "Tvångsstyr utgång 1"
+      },
+      "output_force_2": {
+        "name": "Tvångsstyr utgång 2"
+      },
+      "rca_handle": {
+        "name": "Handtag"
+      },
+      "rcm_ac_alarm_enable": {
+        "name": "Aktivera RCM AC-larm"
+      },
+      "rcm_ac_pre_alarm_enable": {
+        "name": "Aktivera RCM AC-förlarm"
+      },
+      "rcm_rms_alarm_enable": {
+        "name": "Aktivera RCM RMS-larm"
+      },
+      "rcm_rms_pre_alarm_enable": {
+        "name": "Aktivera RCM RMS-förlarm"
+      },
+      "switch_standby": {
+        "name": "Elektronisk till/standby-styrning"
+      },
+      "unlock": {
+        "name": "Lås upp"
+      },
+      "versicharge_charging_enabled": {
+        "name": "Laddning aktiverad"
+      }
+    },
+    "select": {
+      "ard_auto_reclose": {
+        "name": "ARD automatisk återinkoppling"
+      },
+      "attached_device_type": {
+        "name": "Ansluten enhetstyp"
+      },
+      "ecpd_instantaneous_trip_behaviour": {
+        "name": "Momentan utlösningskaraktär"
+      },
+      "ecpd_nominal_current": {
+        "name": "Märkström"
+      },
+      "ecpd_rcd_sensitivity": {
+        "name": "Jordfelsbrytarens känslighet"
+      },
+      "ecpd_rcd_tripping_time": {
+        "name": "Jordfelsbrytarens utlösningstid"
+      },
+      "ecpd_residual_current_trip_behaviour": {
+        "name": "Utlösningskaraktär vid jordfel"
+      },
+      "ecpd_time_delay_release_behaviour": {
+        "name": "Tidsfördröjd utlösningskaraktär"
+      },
+      "remote_control_communication": {
+        "name": "Källa för fjärrstyrning"
+      }
+    },
+    "button": {
+      "reset_manual_off": {
+        "name": "Återställ manuellt frånslag"
+      },
+      "start_rcm_test": {
+        "name": "Starta RCM-test"
+      },
+      "start_self_rcd_test": {
+        "name": "Starta Self-RCD-test"
+      },
+      "unpair_device": {
+        "name": "Koppla från enheten permanent"
+      }
+    },
+    "number": {
+      "rcm_ac_alarm_threshold": {
+        "name": "RCM AC-larmgräns"
+      },
+      "rcm_ac_pre_alarm_threshold": {
+        "name": "RCM AC-förlarmsgräns"
+      },
+      "rcm_rms_alarm_threshold": {
+        "name": "RCM RMS-larmgräns"
+      },
+      "rcm_rms_pre_alarm_threshold": {
+        "name": "RCM RMS-förlarmsgräns"
+      },
+      "versicharge_charging_current": {
+        "name": "Börvärde laddström"
+      },
+      "versicharge_charging_power": {
+        "name": "Börvärde laddeffekt"
+      },
+      "versicharge_fallback_current": {
+        "name": "Reservström"
+      },
+      "versicharge_fallback_time": {
+        "name": "Reservtid"
+      }
+    },
+    "binary_sensor": {
+      "versicharge_vehicle_connected": {
+        "name": "Fordon anslutet"
+      },
+      "versicharge_charging": {
+        "name": "Laddar"
+      },
+      "versicharge_problem": {
+        "name": "Problem"
+      }
+    }
+  }
+}
