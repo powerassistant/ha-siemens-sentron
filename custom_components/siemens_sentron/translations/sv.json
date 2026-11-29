@@ -25,7 +25,7 @@
   "entity": {
     "sensor": {
       "active_power": {
-        "name": "Aktiv effekt"
+        "name": "Effekt – aktiv"
       },
       "actual_tariff": {
         "name": "Aktuell tariff"
@@ -43,13 +43,13 @@
         "name": "Utlösning aktiv"
       },
       "apparent_power": {
-        "name": "Skenbar effekt"
+        "name": "Effekt – skenbar"
       },
       "attached_device_type": {
         "name": "Ansluten enhetstyp"
       },
       "average_temperature": {
-        "name": "Medeltemperatur"
+        "name": "Temperatur – medelvärde"
       },
       "ble_signal_strength_rssi": {
         "name": "BLE-signalstyrka"
@@ -103,130 +103,130 @@
         "name": "Upptäckta enheter"
       },
       "energy_active_export_tariff_1_collective": {
-        "name": "Aktiv energi export tariff 1"
+        "name": "Energi – aktiv export tariff 1"
       },
       "energy_active_export_tariff_1_l1": {
-        "name": "Aktiv energi export tariff 1 L1"
+        "name": "Energi – aktiv export tariff 1 L1"
       },
       "energy_active_export_tariff_1_l2": {
-        "name": "Aktiv energi export tariff 1 L2"
+        "name": "Energi – aktiv export tariff 1 L2"
       },
       "energy_active_export_tariff_1_l3": {
-        "name": "Aktiv energi export tariff 1 L3"
+        "name": "Energi – aktiv export tariff 1 L3"
       },
       "energy_active_export_tariff_2_collective": {
-        "name": "Aktiv energi export tariff 2"
+        "name": "Energi – aktiv export tariff 2"
       },
       "energy_active_export_tariff_2_l1": {
-        "name": "Aktiv energi export tariff 2 L1"
+        "name": "Energi – aktiv export tariff 2 L1"
       },
       "energy_active_export_tariff_2_l2": {
-        "name": "Aktiv energi export tariff 2 L2"
+        "name": "Energi – aktiv export tariff 2 L2"
       },
       "energy_active_export_tariff_2_l3": {
-        "name": "Aktiv energi export tariff 2 L3"
+        "name": "Energi – aktiv export tariff 2 L3"
       },
       "energy_active_import_tariff_1_collective": {
-        "name": "Aktiv energi import tariff 1"
+        "name": "Energi – aktiv import tariff 1"
       },
       "energy_active_import_tariff_1_l1": {
-        "name": "Aktiv energi import tariff 1 L1"
+        "name": "Energi – aktiv import tariff 1 L1"
       },
       "energy_active_import_tariff_1_l2": {
-        "name": "Aktiv energi import tariff 1 L2"
+        "name": "Energi – aktiv import tariff 1 L2"
       },
       "energy_active_import_tariff_1_l3": {
-        "name": "Aktiv energi import tariff 1 L3"
+        "name": "Energi – aktiv import tariff 1 L3"
       },
       "energy_active_import_tariff_2_collective": {
-        "name": "Aktiv energi import tariff 2"
+        "name": "Energi – aktiv import tariff 2"
       },
       "energy_active_import_tariff_2_l1": {
-        "name": "Aktiv energi import tariff 2 L1"
+        "name": "Energi – aktiv import tariff 2 L1"
       },
       "energy_active_import_tariff_2_l2": {
-        "name": "Aktiv energi import tariff 2 L2"
+        "name": "Energi – aktiv import tariff 2 L2"
       },
       "energy_active_import_tariff_2_l3": {
-        "name": "Aktiv energi import tariff 2 L3"
+        "name": "Energi – aktiv import tariff 2 L3"
       },
       "energy_apparent_tariff_1_collective": {
-        "name": "Skenbar energi tariff 1"
+        "name": "Energi – skenbar tariff 1"
       },
       "energy_apparent_tariff_1_l1": {
-        "name": "Skenbar energi tariff 1 L1"
+        "name": "Energi – skenbar tariff 1 L1"
       },
       "energy_apparent_tariff_1_l2": {
-        "name": "Skenbar energi tariff 1 L2"
+        "name": "Energi – skenbar tariff 1 L2"
       },
       "energy_apparent_tariff_1_l3": {
-        "name": "Skenbar energi tariff 1 L3"
+        "name": "Energi – skenbar tariff 1 L3"
       },
       "energy_apparent_tariff_2_collective": {
-        "name": "Skenbar energi tariff 2"
+        "name": "Energi – skenbar tariff 2"
       },
       "energy_apparent_tariff_2_l1": {
-        "name": "Skenbar energi tariff 2 L1"
+        "name": "Energi – skenbar tariff 2 L1"
       },
       "energy_apparent_tariff_2_l2": {
-        "name": "Skenbar energi tariff 2 L2"
+        "name": "Energi – skenbar tariff 2 L2"
       },
       "energy_apparent_tariff_2_l3": {
-        "name": "Skenbar energi tariff 2 L3"
+        "name": "Energi – skenbar tariff 2 L3"
       },
       "energy_export": {
-        "name": "Aktiv energi export"
+        "name": "Energi – aktiv export"
       },
       "energy_import": {
-        "name": "Aktiv energi import"
+        "name": "Energi – aktiv import"
       },
       "energy_reactive_export_tariff_1_collective": {
-        "name": "Reaktiv energi export tariff 1"
+        "name": "Energi – reaktiv export tariff 1"
       },
       "energy_reactive_export_tariff_1_l1": {
-        "name": "Reaktiv energi export tariff 1 L1"
+        "name": "Energi – reaktiv export tariff 1 L1"
       },
       "energy_reactive_export_tariff_1_l2": {
-        "name": "Reaktiv energi export tariff 1 L2"
+        "name": "Energi – reaktiv export tariff 1 L2"
       },
       "energy_reactive_export_tariff_1_l3": {
-        "name": "Reaktiv energi export tariff 1 L3"
+        "name": "Energi – reaktiv export tariff 1 L3"
       },
       "energy_reactive_export_tariff_2_collective": {
-        "name": "Reaktiv energi export tariff 2"
+        "name": "Energi – reaktiv export tariff 2"
       },
       "energy_reactive_export_tariff_2_l1": {
-        "name": "Reaktiv energi export tariff 2 L1"
+        "name": "Energi – reaktiv export tariff 2 L1"
       },
       "energy_reactive_export_tariff_2_l2": {
-        "name": "Reaktiv energi export tariff 2 L2"
+        "name": "Energi – reaktiv export tariff 2 L2"
       },
       "energy_reactive_export_tariff_2_l3": {
-        "name": "Reaktiv energi export tariff 2 L3"
+        "name": "Energi – reaktiv export tariff 2 L3"
       },
       "energy_reactive_import_tariff_1_collective": {
-        "name": "Reaktiv energi import tariff 1"
+        "name": "Energi – reaktiv import tariff 1"
       },
       "energy_reactive_import_tariff_1_l1": {
-        "name": "Reaktiv energi import tariff 1 L1"
+        "name": "Energi – reaktiv import tariff 1 L1"
       },
       "energy_reactive_import_tariff_1_l2": {
-        "name": "Reaktiv energi import tariff 1 L2"
+        "name": "Energi – reaktiv import tariff 1 L2"
       },
       "energy_reactive_import_tariff_1_l3": {
-        "name": "Reaktiv energi import tariff 1 L3"
+        "name": "Energi – reaktiv import tariff 1 L3"
       },
       "energy_reactive_import_tariff_2_collective": {
-        "name": "Reaktiv energi import tariff 2"
+        "name": "Energi – reaktiv import tariff 2"
       },
       "energy_reactive_import_tariff_2_l1": {
-        "name": "Reaktiv energi import tariff 2 L1"
+        "name": "Energi – reaktiv import tariff 2 L1"
       },
       "energy_reactive_import_tariff_2_l2": {
-        "name": "Reaktiv energi import tariff 2 L2"
+        "name": "Energi – reaktiv import tariff 2 L2"
       },
       "energy_reactive_import_tariff_2_l3": {
-        "name": "Reaktiv energi import tariff 2 L3"
+        "name": "Energi – reaktiv import tariff 2 L3"
       },
       "firmware": {
         "name": "Firmwareversion"
@@ -259,67 +259,67 @@
         "name": "Tvångsstyrningskälla utgång 2"
       },
       "power_active_collective": {
-        "name": "Aktiv effekt"
+        "name": "Effekt – aktiv"
       },
       "power_active_l1": {
-        "name": "Aktiv effekt L1"
+        "name": "Effekt – aktiv L1"
       },
       "power_active_l2": {
-        "name": "Aktiv effekt L2"
+        "name": "Effekt – aktiv L2"
       },
       "power_active_l3": {
-        "name": "Aktiv effekt L3"
+        "name": "Effekt – aktiv L3"
       },
       "power_active_max_actual_period": {
-        "name": "Aktiv effekt max aktuell period"
+        "name": "Effekt – aktiv max aktuell period"
       },
       "power_active_min_actual_period": {
-        "name": "Aktiv effekt min aktuell period"
+        "name": "Effekt – aktiv min aktuell period"
       },
       "power_apparent_collective": {
-        "name": "Skenbar effekt"
+        "name": "Effekt – skenbar"
       },
       "power_apparent_l1": {
-        "name": "Skenbar effekt L1"
+        "name": "Effekt – skenbar L1"
       },
       "power_apparent_l2": {
-        "name": "Skenbar effekt L2"
+        "name": "Effekt – skenbar L2"
       },
       "power_apparent_l3": {
-        "name": "Skenbar effekt L3"
+        "name": "Effekt – skenbar L3"
       },
       "power_factor": {
-        "name": "Effektfaktor"
+        "name": "Effekt – effektfaktor"
       },
       "power_factor_collective": {
-        "name": "Effektfaktor"
+        "name": "Effekt – effektfaktor"
       },
       "power_factor_l1": {
-        "name": "Effektfaktor L1"
+        "name": "Effekt – effektfaktor L1"
       },
       "power_factor_l2": {
-        "name": "Effektfaktor L2"
+        "name": "Effekt – effektfaktor L2"
       },
       "power_factor_l3": {
-        "name": "Effektfaktor L3"
+        "name": "Effekt – effektfaktor L3"
       },
       "power_reactive_q1_collective": {
-        "name": "Reaktiv effekt Q1"
+        "name": "Effekt – reaktiv Q1"
       },
       "power_reactive_q1_l1": {
-        "name": "Reaktiv effekt Q1 L1"
+        "name": "Effekt – reaktiv Q1 L1"
       },
       "power_reactive_q1_l2": {
-        "name": "Reaktiv effekt Q1 L2"
+        "name": "Effekt – reaktiv Q1 L2"
       },
       "power_reactive_q1_l3": {
-        "name": "Reaktiv effekt Q1 L3"
+        "name": "Effekt – reaktiv Q1 L3"
       },
       "power_reactive_q1_max_actual_period": {
-        "name": "Reaktiv effekt Q1 max aktuell period"
+        "name": "Effekt – reaktiv Q1 max aktuell period"
       },
       "power_reactive_q1_min_actual_period": {
-        "name": "Reaktiv effekt Q1 min aktuell period"
+        "name": "Effekt – reaktiv Q1 min aktuell period"
       },
       "powercenter_write_cooldown": {
         "name": "Spärrtid efter skrivning"
@@ -349,7 +349,7 @@
         "name": "Tidpunkt RCM-test"
       },
       "reactive_power": {
-        "name": "Reaktiv effekt"
+        "name": "Effekt – reaktiv"
       },
       "unit_id": {
         "name": "Modbus-enhets-ID"
