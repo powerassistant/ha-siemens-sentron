@@ -102,25 +102,39 @@ discovers supported child devices; PAC2200 and VersiCharge entries are
 standalone. VersiCharge detection starts at unit ID `2` and automatically tries
 unit ID `1` as a fallback. A different unit ID can be entered during setup.
 
-## Installation with HACS
+<a id="installation-with-hacs"></a>
 
-[![Open your Home Assistant instance and add this repository to HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=powerassistant&repository=ha-siemens-sentron&category=integration)
+## Installation via the Marketplace or HACS
 
-Until this repository is accepted into the default HACS catalog, add it as a
-custom repository:
+**Siemens SENTRON** is in the default HACS catalog. The Home Assistant
+Marketplace uses the same catalog. You can open the listing directly with
+the button below or search for it in Home Assistant.
 
-1. Open HACS in Home Assistant.
-2. Open the menu and select **Custom repositories**.
-3. Enter `https://github.com/powerassistant/ha-siemens-sentron`.
-4. Select **Integration** and add the repository.
-5. Select **Siemens SENTRON**, choose the latest release and download it.
-6. Restart Home Assistant.
+[![Open Siemens SENTRON in the Home Assistant Marketplace or HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=powerassistant&repository=ha-siemens-sentron)
+
+### Home Assistant 2026.11 or newer
+
+1. As an administrator, open **Settings → Marketplace**. On first use, review
+   and accept the Marketplace warning to continue.
+2. Search for **Siemens SENTRON** and open the integration.
+3. Select **Install**, review the version and confirm with **Install**.
+4. Restart Home Assistant if prompted. Continue with [setup](#add-the-integration).
+
+### Home Assistant 2026.8–2026.10
+
+1. If you haven’t already done so, [set up HACS](https://hacs.dev/docs/use/).
+   Open **HACS** in the Home Assistant sidebar.
+2. Search for **Siemens SENTRON** and open the integration.
+3. Select **Download** and confirm the latest stable release.
+4. Restart Home Assistant, then [add the integration](#add-the-integration).
 
 ## Add the integration
 
+If the setup dialog is already open, start at step 3.
+
 1. Open **Settings → Devices & services**.
-2. Select **Add integration** and search for **Siemens SENTRON**.
-3. Enter the stable IP address or host name and the Modbus TCP port (normally
+2. Select **Add integration** and choose **Siemens SENTRON**.
+3. Enter the device’s IP address or hostname and the Modbus TCP port (normally
    `502`). Do not include `http://` or `https://`.
 4. After the connection succeeds, assign the root and discovered devices to
    Home Assistant areas as required.
@@ -130,9 +144,9 @@ Only one config entry can use the same host-and-port combination.
 ## Manual installation
 
 Copy `custom_components/siemens_sentron` into the `custom_components` directory
-of the Home Assistant configuration directory, restart Home Assistant, and add
-the integration from the UI. HACS is recommended because it also manages
-updates and release selection.
+of the Home Assistant configuration directory, restart Home Assistant, and
+[add the integration](#add-the-integration). For automatic update notifications,
+install through the Marketplace or HACS instead.
 
 ## Add energy to the Energy Dashboard
 
@@ -183,8 +197,8 @@ automation example, firmware differences and operational limits.
 ## Updates and entity IDs
 
 - Create a Home Assistant backup before updating the integration.
-- HACS installs published GitHub releases; restart Home Assistant after an
-  update.
+- The Marketplace and HACS install published GitHub releases. Restart Home
+  Assistant after updating the integration.
 - Fresh installations use collision-free English entity IDs scoped to the
   config entry and device, including the Modbus `unit_id`.
 - Existing entity IDs, including user-customized IDs, are never renamed
@@ -219,7 +233,8 @@ automation example, firmware differences and operational limits.
 2. Ensure no other Modbus client is exhausting the device connection limit.
 3. Check the device model, firmware and, for Powercenter child devices, the
    expected unit ID.
-4. Restart Home Assistant after installing or upgrading the integration.
+4. Restart Home Assistant after an update or if the integration does not appear
+   after installation.
 5. Enable temporary debug logging and reproduce the issue:
 
 ```yaml

@@ -9,7 +9,7 @@ Bring **SENTRON Powercenter 1000 / 1100 / 2000**, their supported communicative 
 [![Latest release](https://img.shields.io/github/v/release/powerassistant/ha-siemens-sentron)](https://github.com/powerassistant/ha-siemens-sentron/releases/latest)
 [![Release ZIP downloads](https://img.shields.io/github/downloads/powerassistant/ha-siemens-sentron/siemens_sentron.zip?displayAssetName=false)](https://github.com/powerassistant/ha-siemens-sentron/releases)
 [![Validation](https://github.com/powerassistant/ha-siemens-sentron/actions/workflows/validate.yml/badge.svg)](https://github.com/powerassistant/ha-siemens-sentron/actions/workflows/validate.yml)
-[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=powerassistant&repository=ha-siemens-sentron&category=integration)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=powerassistant&repository=ha-siemens-sentron)
 [![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 [Supported devices](#supported-devices) · [Use cases](#what-you-can-do) · [Get started](#get-started) · [Screenshots](docs/SCREENSHOTS.md)
@@ -72,13 +72,24 @@ The automation capture shows the completion step, not the full start/notificatio
 
 Requires **Home Assistant 2026.8.0+**, commissioned devices with Modbus TCP enabled, and a stable IP address or hostname.
 
-[![Add this repository to HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=powerassistant&repository=ha-siemens-sentron&category=integration)
+<!-- ha-marketplace:exclude-start -->
 
-1. **Install:** Download **Siemens SENTRON** through HACS and restart Home Assistant. If not listed, add `https://github.com/powerassistant/ha-siemens-sentron` as a custom repository of type **Integration**.
-2. **Connect:** Open **Settings → Devices & services → Add integration → Siemens SENTRON**. Enter the IP address/hostname and TCP port, normally **502**.
-3. **Use:** Let discovery finish, assign device names/areas, and select the entities for your dashboards or automations.
+**Siemens SENTRON** is listed in the default HACS catalog. You can install it directly without adding a repository URL.
 
-[Manual installation & troubleshooting](docs/TECHNICAL_REFERENCE.md) · [Entity model](docs/ENTITY_MODEL.md) · [Architecture](docs/ARCHITECTURE.md) · [Changelog](CHANGELOG.md)
+[![Open Siemens SENTRON in the Home Assistant Marketplace or HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=powerassistant&repository=ha-siemens-sentron)
+
+| Home Assistant version | How to install |
+| --- | --- |
+| **2026.11 or newer** | Open **Settings → Marketplace**, search for **Siemens SENTRON** and select **Install**. Restart Home Assistant if prompted. |
+| **2026.8–2026.10** | Open **HACS** in the sidebar, search for **Siemens SENTRON** and select **Download**. Restart Home Assistant. |
+
+<!-- ha-marketplace:exclude-end -->
+
+1. If setup does not open automatically, go to **Settings → Devices & services → Add integration** and select **Siemens SENTRON**.
+2. Enter the device’s IP address or hostname and the Modbus TCP port (default `502`).
+3. Wait for discovery to finish, then assign devices to areas and choose entities for your dashboards or automations.
+
+[Manual installation](docs/TECHNICAL_REFERENCE.md#manual-installation) · [Troubleshooting](docs/TECHNICAL_REFERENCE.md#troubleshooting) · [Entity model](docs/ENTITY_MODEL.md) · [Architecture](docs/ARCHITECTURE.md) · [Changelog](CHANGELOG.md)
 
 ## Safety, support & license
 
